@@ -1,8 +1,8 @@
 export function PrBanner() {
   return (
-    <div className="border-b border-[#e4d3b0] bg-[#f3e6cc] text-[#5c4318]">
-      <p className="mx-auto max-w-6xl px-4 py-2 text-center text-[13px] font-medium leading-6 sm:text-sm">
-        PR：本サイトはアフィリエイト広告（プロモーション）を利用しています
+    <div className="border-b border-amber-soft bg-amber-soft text-[#92400e]">
+      <p className="mx-auto max-w-6xl px-3 py-1.5 text-center text-[11px] font-medium leading-5 tracking-tight sm:px-4 sm:text-[13px] sm:leading-6">
+        PR：当サイトはアフィリエイト広告を利用しています
       </p>
     </div>
   );

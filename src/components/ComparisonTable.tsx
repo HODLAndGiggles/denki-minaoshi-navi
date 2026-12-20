@@ -50,12 +50,12 @@ const rows: { label: string; values: Record<(typeof services)[number]["id"], str
 
 export function ComparisonTable() {
   return (
-    <div className="overflow-x-auto rounded-2xl border border-line bg-paper">
+    <div className="overflow-x-auto rounded-2xl border border-line bg-white">
       <table className="min-w-[760px] w-full border-collapse text-left text-sm">
         <caption className="sr-only">紹介中の4サービスの比較表</caption>
-        <thead className="bg-navy text-white">
+        <thead className="bg-emerald text-white">
           <tr>
-            <th scope="col" className="sticky left-0 z-10 bg-navy px-4 py-3 font-medium">
+            <th scope="col" className="sticky left-0 z-10 bg-emerald px-4 py-3 font-medium">
               比較項目
             </th>
             {services.map((service) => (
@@ -68,11 +68,11 @@ export function ComparisonTable() {
         <tbody>
           {rows.map((row) => (
             <tr key={row.label} className="border-t border-line align-top">
-              <th scope="row" className="sticky left-0 z-10 whitespace-nowrap bg-cream px-4 py-3 font-medium text-navy">
+              <th scope="row" className="sticky left-0 z-10 whitespace-nowrap bg-mist px-4 py-3 font-medium text-navy">
                 {row.label}
               </th>
               {services.map((service) => (
-                <td key={service.id} className="px-4 py-3 leading-7 text-muted">
+                <td key={service.id} className="px-4 py-3 leading-7 text-slate">
                   {row.values[service.id]}
                 </td>
               ))}

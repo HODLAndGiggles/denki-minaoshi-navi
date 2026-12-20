@@ -20,13 +20,15 @@ export function AffiliateCta({ serviceId, label, variant = "primary" }: Affiliat
 
   const className =
     variant === "primary"
-      ? "inline-flex items-center justify-center rounded-full bg-emerald px-5 py-3 text-sm font-medium text-white hover:bg-emerald-dark"
-      : "inline-flex items-center justify-center rounded-full border border-navy/20 bg-white px-5 py-3 text-sm font-medium text-navy hover:border-emerald hover:text-emerald";
+      ? "inline-flex min-h-12 w-full items-center justify-center rounded-full bg-emerald px-4 py-3 text-center text-sm font-bold leading-6 text-white hover:bg-emerald-dark sm:w-auto sm:px-5"
+      : "inline-flex min-h-12 w-full items-center justify-center rounded-full border border-line-strong bg-white px-4 py-3 text-center text-sm font-bold leading-6 text-navy hover:border-emerald hover:text-emerald sm:w-auto sm:px-5";
 
   return (
     <a href={link.affiliateUrl} target="_blank" rel={ctaRel(link.affiliateUrl)} className={className}>
       {text}
-      <span className="sr-only">（新しいタブで開きます）</span>
+      <span className="sr-only">
+        （{link.name}、新しいタブで開きます）
+      </span>
     </a>
   );
 }

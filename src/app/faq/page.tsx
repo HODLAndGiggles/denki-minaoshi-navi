@@ -12,8 +12,8 @@ export default function FaqPage() {
   return (
     <div className="mx-auto max-w-3xl px-4 py-10">
       <p className="text-sm font-medium text-emerald">FAQ</p>
-      <h1 className="mt-2 font-serif text-3xl text-navy">よくある質問</h1>
-      <p className="mt-4 text-sm leading-8 text-muted">
+      <h1 className="mt-2 text-3xl font-bold text-navy">よくある質問</h1>
+      <p className="mt-4 text-sm leading-8 text-slate">
         切り替えの手続き、停電、解約金、賃貸住宅、対象エリアについて、一般的な仕組みと、紹介中サービスの公式案内を分けて説明します。個別の契約判断は、各公式窓口でご確認ください。
       </p>
       <div className="mt-8">
