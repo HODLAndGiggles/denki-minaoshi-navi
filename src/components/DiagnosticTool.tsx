@@ -64,11 +64,11 @@ export function DiagnosticTool() {
   }
 
   return (
-    <section id="diagnosis" className="scroll-mt-36 rounded-3xl border border-line bg-paper p-5 shadow-sm sm:p-8">
+    <section id="diagnosis" className="scroll-mt-6 rounded-3xl border border-line bg-white p-5 shadow-sm sm:p-8">
       <div className="max-w-3xl">
         <p className="text-sm font-medium text-emerald">新電力おすすめ診断</p>
-        <h2 className="mt-2 font-serif text-2xl text-navy sm:text-3xl">条件から、確認する候補を絞る</h2>
-        <p className="mt-3 text-sm leading-7 text-muted">
+        <h2 className="mt-2 text-2xl font-bold text-navy sm:text-3xl">条件から、確認する候補を絞る</h2>
+        <p className="mt-3 text-sm leading-7 text-slate">
           地域、世帯人数、おおよその月額電気代、住まいの種類を選ぶと、紹介中の4サービスについて対象可否を判定します。削減額の計算や、最安の保証は行いません。
         </p>
       </div>
@@ -83,7 +83,7 @@ export function DiagnosticTool() {
         <label className="grid gap-2 text-sm">
           <span className="font-medium text-navy">お住まいの都道府県</span>
           <select
-            className="rounded-xl border border-line bg-white px-3 py-3"
+            className="rounded-xl border border-line-strong bg-white px-3 py-3 text-navy"
             value={input.prefecture}
             onChange={(event) => update("prefecture", event.target.value as Prefecture)}
           >
@@ -98,7 +98,7 @@ export function DiagnosticTool() {
         <fieldset className="grid gap-2 text-sm">
           <legend className="font-medium text-navy">離島にお住まいですか</legend>
           <div className="flex gap-3">
-            <label className="flex flex-1 items-center gap-2 rounded-xl border border-line bg-white px-3 py-3">
+            <label className="flex flex-1 items-center gap-2 rounded-xl border border-line-strong bg-white px-3 py-3 text-navy">
               <input
                 type="radio"
                 name="remoteIsland"
@@ -107,7 +107,7 @@ export function DiagnosticTool() {
               />
               いいえ
             </label>
-            <label className="flex flex-1 items-center gap-2 rounded-xl border border-line bg-white px-3 py-3">
+            <label className="flex flex-1 items-center gap-2 rounded-xl border border-line-strong bg-white px-3 py-3 text-navy">
               <input
                 type="radio"
                 name="remoteIsland"
@@ -122,7 +122,7 @@ export function DiagnosticTool() {
         <label className="grid gap-2 text-sm">
           <span className="font-medium text-navy">世帯人数</span>
           <select
-            className="rounded-xl border border-line bg-white px-3 py-3"
+            className="rounded-xl border border-line-strong bg-white px-3 py-3 text-navy"
             value={input.householdSize}
             onChange={(event) => update("householdSize", event.target.value as HouseholdSize)}
           >
@@ -137,7 +137,7 @@ export function DiagnosticTool() {
         <label className="grid gap-2 text-sm">
           <span className="font-medium text-navy">おおよその月額電気代</span>
           <select
-            className="rounded-xl border border-line bg-white px-3 py-3"
+            className="rounded-xl border border-line-strong bg-white px-3 py-3 text-navy"
             value={input.billBand}
             onChange={(event) => update("billBand", event.target.value as BillBand)}
           >
@@ -152,7 +152,7 @@ export function DiagnosticTool() {
         <label className="grid gap-2 text-sm">
           <span className="font-medium text-navy">住まいの種類</span>
           <select
-            className="rounded-xl border border-line bg-white px-3 py-3"
+            className="rounded-xl border border-line-strong bg-white px-3 py-3 text-navy"
             value={input.homeType}
             onChange={(event) => update("homeType", event.target.value as HomeType)}
           >
@@ -167,7 +167,7 @@ export function DiagnosticTool() {
         <label className="grid gap-2 text-sm">
           <span className="font-medium text-navy">契約の種類</span>
           <select
-            className="rounded-xl border border-line bg-white px-3 py-3"
+            className="rounded-xl border border-line-strong bg-white px-3 py-3 text-navy"
             value={input.contractKind}
             onChange={(event) => update("contractKind", event.target.value as ContractKind)}
           >
@@ -182,7 +182,7 @@ export function DiagnosticTool() {
         <div className="sm:col-span-2">
           <button
             type="submit"
-            className="w-full rounded-full bg-navy px-5 py-3 text-sm font-medium text-white hover:bg-navy-deep sm:w-auto"
+            className="w-full rounded-full bg-emerald px-5 py-3 text-sm font-bold text-white hover:bg-emerald-dark sm:w-auto"
           >
             条件に合う候補を見る
           </button>
@@ -191,9 +191,9 @@ export function DiagnosticTool() {
 
       {submitted ? (
         <div className="mt-8 border-t border-line pt-6" aria-live="polite">
-          <h3 className="font-serif text-xl text-navy">診断結果</h3>
+          <h3 className="text-xl font-bold text-navy">診断結果</h3>
           <p className="mt-3 text-sm leading-7 text-ink">{result.summary}</p>
-          <p className="mt-3 rounded-xl bg-amber-soft px-4 py-3 text-sm leading-7 text-[#5c4318]">{result.billGuidance}</p>
+          <p className="mt-3 rounded-xl bg-amber-soft px-4 py-3 text-sm leading-7 text-[#92400e]">{result.billGuidance}</p>
 
           <div className="mt-5 grid gap-4">
             {result.judgements.map((judgement) => {
@@ -208,20 +208,20 @@ export function DiagnosticTool() {
                       ? highlighted
                         ? "border-emerald bg-emerald-soft"
                         : "border-line bg-white"
-                      : "border-line bg-[#f3f1ec]"
+                      : "border-line bg-mist"
                   }`}
                 >
                   <div className="flex flex-wrap items-center gap-2">
                     <h4 className="font-medium text-navy">{service.name}</h4>
                     <span
                       className={`rounded-full px-2.5 py-1 text-xs ${
-                        judgement.eligible ? "bg-white text-emerald-dark" : "bg-white text-muted"
+                        judgement.eligible ? "bg-white text-emerald-dark" : "bg-white text-slate"
                       }`}
                     >
                       {judgement.eligible ? (highlighted ? "先に確認したい候補" : "条件上の候補") : "今回の条件では対象外"}
                     </span>
                   </div>
-                  <ul className="mt-3 list-disc space-y-1 pl-5 text-sm leading-7 text-muted">
+                  <ul className="mt-3 list-disc space-y-1 pl-5 text-sm leading-7 text-slate">
                     {(judgement.eligible ? judgement.reasons : judgement.blockers).map((line) => (
                       <li key={line}>{line}</li>
                     ))}

@@ -13,9 +13,9 @@ export default function AboutPage() {
   return (
     <div className="mx-auto max-w-3xl px-4 py-10">
       <p className="text-sm font-medium text-emerald">About</p>
-      <h1 className="mt-2 font-serif text-3xl text-navy">運営者情報</h1>
+      <h1 className="mt-2 text-3xl font-bold text-navy">運営者情報</h1>
 
-      <dl className="mt-8 divide-y divide-line overflow-hidden rounded-2xl border border-line bg-paper">
+      <dl className="mt-8 divide-y divide-line overflow-hidden rounded-2xl border border-line bg-white">
         <div className="grid gap-1 px-5 py-4 sm:grid-cols-[10rem_1fr]">
           <dt className="text-sm font-medium text-navy">サイト名</dt>
           <dd className="text-sm leading-7">{site.name}</dd>

@@ -1,57 +1,77 @@
 @import "tailwindcss";
 
 :root {
-  --cream: #f6f3ec;
-  --paper: #fffdf9;
-  --ink: #1c2833;
-  --muted: #5c6b76;
-  --line: #e3d9c8;
-  --navy: #16324f;
-  --navy-deep: #0e2236;
-  --emerald: #0d6b52;
-  --emerald-dark: #0a5340;
-  --emerald-soft: #e7f3ee;
-  --amber: #8a5a22;
-  --amber-soft: #f8f0e4;
+  --bg: #f8faf9;
+  --paper: #ffffff;
+  --mist: #f3f7f5;
+  --ink: #0f172a;
+  --slate: #334155;
+  --muted: #334155;
+  --line: #94a3b8;
+  --line-soft: #d7e3de;
+  --navy: #0f172a;
+  --navy-deep: #0b1220;
+  --emerald: #0f766e;
+  --emerald-bright: #0d9488;
+  --emerald-dark: #115e59;
+  --emerald-soft: #ccfbf1;
+  --amber: #b45309;
+  --amber-bright: #d97706;
+  --amber-soft: #fef3c7;
+  --font-jp: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", "Meiryo",
+    system-ui, sans-serif;
 }
 
 @theme inline {
-  --color-cream: var(--cream);
+  --color-bg: var(--bg);
+  --color-cream: var(--bg);
   --color-paper: var(--paper);
+  --color-mist: var(--mist);
   --color-ink: var(--ink);
+  --color-slate: var(--slate);
   --color-muted: var(--muted);
-  --color-line: var(--line);
+  --color-line: var(--line-soft);
+  --color-line-strong: var(--line);
   --color-navy: var(--navy);
   --color-navy-deep: var(--navy-deep);
   --color-emerald: var(--emerald);
+  --color-emerald-bright: var(--emerald-bright);
   --color-emerald-dark: var(--emerald-dark);
   --color-emerald-soft: var(--emerald-soft);
   --color-amber: var(--amber);
+  --color-amber-bright: var(--amber-bright);
   --color-amber-soft: var(--amber-soft);
-  --font-sans: var(--font-noto-sans);
-  --font-serif: var(--font-noto-serif);
+  --font-sans: var(--font-jp);
+  --font-serif: var(--font-jp);
 }
 
 html {
   scroll-behavior: smooth;
+  color-scheme: light;
 }
 
 body {
-  background: var(--cream);
+  background: var(--bg);
   color: var(--ink);
-  font-family: var(--font-noto-sans), "Hiragino Sans", "Noto Sans JP", sans-serif;
+  font-family: var(--font-jp);
   line-height: 1.8;
 }
 
 ::selection {
-  background: #cfe6dc;
+  background: #99f6e4;
+  color: #0f172a;
+}
+
+:focus-visible {
+  outline: 3px solid #0f766e;
+  outline-offset: 2px;
 }
 
 .article-body h2 {
   margin-top: 2.25rem;
   margin-bottom: 0.75rem;
-  font-family: var(--font-noto-serif), "Hiragino Mincho ProN", serif;
   font-size: 1.35rem;
+  font-weight: 700;
   line-height: 1.5;
   color: var(--navy);
 }

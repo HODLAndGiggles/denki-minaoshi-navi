@@ -11,8 +11,8 @@ export const metadata: Metadata = pageMetadata({
 export default function PrivacyPage() {
   return (
     <div className="mx-auto max-w-3xl px-4 py-10">
-      <h1 className="font-serif text-3xl text-navy">プライバシーポリシー</h1>
-      <p className="mt-4 text-sm leading-8 text-muted">
+      <h1 className="text-3xl font-bold text-navy">プライバシーポリシー</h1>
+      <p className="mt-4 text-sm leading-8 text-slate">
         {site.operator}（以下「当サイト」）は、閲覧者の情報を次の方針で取り扱います。制定日・最終更新日：{site.reviewedOn}
       </p>
 

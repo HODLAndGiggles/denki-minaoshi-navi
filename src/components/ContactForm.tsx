@@ -52,7 +52,7 @@ export function ContactForm() {
     return (
       <div className="rounded-2xl border border-emerald/30 bg-emerald-soft p-5" role="status">
         <p className="font-medium text-navy">入力内容を確認しました</p>
-        <p className="mt-2 text-sm leading-7 text-muted">
+        <p className="mt-2 text-sm leading-7 text-slate">
           受付番号は <span className="font-medium text-ink">{receiptId}</span> です。このサイトは静的ページとして公開しているため、入力内容はサーバーへ送信・保存されません。内容の控えが必要な場合は、下の文面を保存してください。電力会社との契約条件や料金の個別確認は、各公式窓口へお問い合わせください。
         </p>
         <pre className="mt-4 overflow-x-auto whitespace-pre-wrap rounded-xl bg-white p-4 text-sm leading-7 text-ink">{summary}</pre>
@@ -75,7 +75,7 @@ export function ContactForm() {
       <label className="grid gap-2 text-sm">
         <span className="font-medium text-navy">お名前</span>
         <input
-          className="rounded-xl border border-line bg-white px-3 py-3"
+          className="rounded-xl border border-line-strong bg-white px-3 py-3 text-navy"
           value={form.name}
           onChange={(event) => setForm((current) => ({ ...current, name: event.target.value }))}
           autoComplete="name"
@@ -87,7 +87,7 @@ export function ContactForm() {
         <span className="font-medium text-navy">メールアドレス</span>
         <input
           type="email"
-          className="rounded-xl border border-line bg-white px-3 py-3"
+          className="rounded-xl border border-line-strong bg-white px-3 py-3 text-navy"
           value={form.email}
           onChange={(event) => setForm((current) => ({ ...current, email: event.target.value }))}
           autoComplete="email"
@@ -98,7 +98,7 @@ export function ContactForm() {
       <label className="grid gap-2 text-sm">
         <span className="font-medium text-navy">お問い合わせ種別</span>
         <select
-          className="rounded-xl border border-line bg-white px-3 py-3"
+          className="rounded-xl border border-line-strong bg-white px-3 py-3 text-navy"
           value={form.topic}
           onChange={(event) => setForm((current) => ({ ...current, topic: event.target.value }))}
         >
@@ -110,7 +110,7 @@ export function ContactForm() {
       <label className="grid gap-2 text-sm">
         <span className="font-medium text-navy">お問い合わせ内容</span>
         <textarea
-          className="min-h-40 rounded-xl border border-line bg-white px-3 py-3"
+          className="min-h-40 rounded-xl border border-line-strong bg-white px-3 py-3 text-navy"
           value={form.message}
           onChange={(event) => setForm((current) => ({ ...current, message: event.target.value }))}
           required
@@ -135,7 +135,7 @@ export function ContactForm() {
       ) : null}
       <button
         type="submit"
-        className="rounded-full bg-navy px-5 py-3 text-sm font-medium text-white hover:bg-navy-deep"
+        className="rounded-full bg-emerald px-5 py-3 text-sm font-bold text-white hover:bg-emerald-dark"
       >
         入力内容を確認する
       </button>
