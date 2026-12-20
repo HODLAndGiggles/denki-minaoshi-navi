@@ -1,0 +1,4 @@
+# Netlify / Cloudflare Pages
+# 各ページは trailingSlash 付きの静的 HTML として書き出します。
+# 存在しないパスだけ 404 にします。SPA の全面フォールバックは使いません。
+/*    /404.html   404

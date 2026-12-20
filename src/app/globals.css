@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+:root {
+  --cream: #f6f3ec;
+  --paper: #fffdf9;
+  --ink: #1c2833;
+  --muted: #5c6b76;
+  --line: #e3d9c8;
+  --navy: #16324f;
+  --navy-deep: #0e2236;
+  --emerald: #0d6b52;
+  --emerald-dark: #0a5340;
+  --emerald-soft: #e7f3ee;
+  --amber: #8a5a22;
+  --amber-soft: #f8f0e4;
+}
+
+@theme inline {
+  --color-cream: var(--cream);
+  --color-paper: var(--paper);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-navy: var(--navy);
+  --color-navy-deep: var(--navy-deep);
+  --color-emerald: var(--emerald);
+  --color-emerald-dark: var(--emerald-dark);
+  --color-emerald-soft: var(--emerald-soft);
+  --color-amber: var(--amber);
+  --color-amber-soft: var(--amber-soft);
+  --font-sans: var(--font-noto-sans);
+  --font-serif: var(--font-noto-serif);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--cream);
+  color: var(--ink);
+  font-family: var(--font-noto-sans), "Hiragino Sans", "Noto Sans JP", sans-serif;
+  line-height: 1.8;
+}
+
+::selection {
+  background: #cfe6dc;
+}
+
+.article-body h2 {
+  margin-top: 2.25rem;
+  margin-bottom: 0.75rem;
+  font-family: var(--font-noto-serif), "Hiragino Mincho ProN", serif;
+  font-size: 1.35rem;
+  line-height: 1.5;
+  color: var(--navy);
+}
+
+.article-body h3 {
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--navy);
+}
+
+.article-body p,
+.article-body ul,
+.article-body ol {
+  margin-bottom: 1rem;
+}
+
+.article-body ul,
+.article-body ol {
+  padding-left: 1.25rem;
+}
+
+.article-body ul {
+  list-style: disc;
+}
+
+.article-body ol {
+  list-style: decimal;
+}
+
+.article-body li + li {
+  margin-top: 0.35rem;
+}
+
+.article-body a {
+  color: var(--emerald-dark);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
