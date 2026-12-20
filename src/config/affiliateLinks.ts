@@ -60,16 +60,16 @@ export const affiliateLinks: Record<A8ProgramId, AffiliateLinkConfig> = {
     serviceId: "arcana",
     name: "アルカナエナジー",
     officialUrl: "https://arcn.jp/",
-    affiliateUrl: "https://arcn.jp/",
-    impressionPixelUrl: null,
+    affiliateUrl: "https://px.a8.net/svt/ejp?a8mat=4BIVZZ+13W32Y+5HNU+5YJRM",
+    impressionPixelUrl: "https://www14.a8.net/0.gif?a8mat=4BIVZZ+13W32Y+5HNU+5YJRM",
   },
   s00000013511010: {
     programId: "s00000013511010",
     serviceId: "enepi",
     name: "エネピ（電気料金比較）",
     officialUrl: "https://enepi.jp/electricity",
-    affiliateUrl: "https://enepi.jp/electricity",
-    impressionPixelUrl: null,
+    affiliateUrl: "https://px.a8.net/svt/ejp?a8mat=4BIVZZ+14HIOQ+2W92+1NJK7M",
+    impressionPixelUrl: "https://www14.a8.net/0.gif?a8mat=4BIVZZ+14HIOQ+2W92+1NJK7M",
   },
 };
 
@@ -93,6 +93,6 @@ export function isAffiliateDestination(url: string): boolean {
 
 export function ctaRel(url: string): string {
   return isAffiliateDestination(url)
-    ? "sponsored noopener noreferrer"
+    ? "nofollow sponsored noopener noreferrer"
     : "noopener noreferrer";
 }

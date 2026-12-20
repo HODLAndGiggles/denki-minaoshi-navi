@@ -10,7 +10,10 @@ export function ImpressionPixels() {
   }
 
   return (
-    <div aria-hidden="true" className="hidden">
+    <div
+      aria-hidden="true"
+      className="pointer-events-none absolute h-px w-px overflow-hidden"
+    >
       {pixels.map((item) => (
         // A8.net の計測ピクセル。affiliateLinks.ts で URL を設定したときだけ読み込む。
         // eslint-disable-next-line @next/next/no-img-element
