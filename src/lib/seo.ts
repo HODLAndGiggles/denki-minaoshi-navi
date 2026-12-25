@@ -24,6 +24,7 @@ export function pageMetadata({
   const fullTitle = title
     ? `${title}｜${site.name}`
     : `${site.name}｜新電力・電気代の見直し比較`;
+  const ogImageUrl = absoluteUrl("/og-image.png");
 
   return {
     ...(title ? { title } : {}),
@@ -38,6 +39,11 @@ export function pageMetadata({
       locale: "ja_JP",
       type: "website",
       siteName: site.name,
+      images: [{ url: ogImageUrl, width: 1200, height: 630, alt: `${site.name}｜検針票から5分でわかる電力会社比較` }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      images: [ogImageUrl],
     },
   };
 }
