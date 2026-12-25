@@ -1,0 +1,60 @@
+# でんき見直しナビ — 完全ガイド（llms-full.txt）
+
+- サイト名: でんき見直しナビ
+- タグライン: 家庭の電気契約を、条件から落ち着いて見直す
+- URL: https://hodlandgiggles.github.io/denki-minaoshi-navi/
+- 運営: でんき見直しナビ編集部
+- 確認基準日: 2026-12-20
+
+## 編集方針・免責事項（重要）
+- 本サイトはアフィリエイト広告（PRリンク）を掲載しています。
+- 掲載内容は各社公式サイト・FAQ・電気需給約款等の公開情報をもとに整理していますが、料金単価・キャンペーン・対象エリア・受付条件は予告なく変更されることがあります。
+- 新電力への切り替えによって電気料金が必ず下がるわけではありません。現在の契約プラン、使用量、季節変動、市場連動単価、燃料費調整額、オール電化や太陽光設備の有無などによって試算結果は変わります。
+- 実際の申し込み前に、必ず自宅の検針票（契約プラン・アンペア・月間使用量・供給地点特定番号）を手元に用意し、各社公式サイトで最新の条件・見積もりを確認してください。
+
+## 比較対象4サービスの概要
+
+### 1. オクトパスエナジー（小売電気事業者）
+- 運営会社: TGオクトパスエナジー株式会社
+- 概要: 家庭向けの電気小売サービス。公式サイトでは、沖縄県と離島を除く地域での供給、切り替え時の工事・立ち会い不要、解約金・違約金がかからない料金設計を案内。太陽光、オール電化、EV向けのプランも用意。
+- 対象エリア: 沖縄県および離島を除く地域（公式案内）。申し込み前に郵便番号で対象可否を確認。
+- 詳細記事: https://hodlandgiggles.github.io/denki-minaoshi-navi/articles/octopus-energy/
+
+### 2. リボンエナジー（小売電気事業者）
+- 運営会社: 株式会社リボンエナジー
+- 概要: 家庭向けの電気小売サービス。公式サイトでは、基本料金がアンペア数にかかわらず0円であること、住まいの条件に応じた割引、初期費用・解約金・契約期間の縛りがないことを案内。料金には市場価格に連動する変動従量料金が含まれる点に注意が必要。個人契約・18歳以上などの案内条件あり。
+- 対象エリア: 沖縄県および離島を除く全国9エリア（公式FAQ・電気需給約款）。
+- 詳細記事: https://hodlandgiggles.github.io/denki-minaoshi-navi/articles/ribbon-energy/
+
+### 3. アルカナエナジー（小売電気事業者）
+- 運営会社: アルカナエナジー株式会社
+- 概要: 家庭向けプラン「アルカナ おうちでんき」は、基本料金0円で、使った電力量に応じた従量料金が中心の設計。公式サイトではオール電化住宅を対象外としており、本サイトで案内する条件でも高圧契約・法人契約・オール電化住宅を対象外としています。
+- 対象エリア: 沖縄県および離島を除く地域（電気需給約款）。家庭向けプランの対象可否は公式サイトで確認。
+- 詳細記事: https://hodlandgiggles.github.io/denki-minaoshi-navi/articles/arcana-and-enepi/
+
+### 4. エネピ（電気料金比較サービス）
+- 運営会社: 株式会社じげん
+- 概要: 電力会社そのものではなく、電気の使用状況をもとに料金プランの比較・提案を行うサービス。公式サイトでは見積もりから切り替え相談まで無料と案内。提案されるのはエネピが紹介できる会社・プランに限られます。
+- 対象エリア: 沖縄県は電気の比較申し込み対象外として案内。離島を含むその他の住所は申し込み画面で対象可否を確認。
+- 詳細記事: https://hodlandgiggles.github.io/denki-minaoshi-navi/articles/arcana-and-enepi/
+
+## 共通のチェックポイント・注意点
+1. 沖縄県・離島は多くの新電力・比較サービスで対象外となるケースがあります。
+2. オール電化住宅、高圧一括受電のマンション、法人契約・契約名義の違いにより対象外となる場合があります。
+3. 新電力に切り替えても、電気を届ける送配電網はこれまでと同じ地域の一般送配電事業者が管理するため、切り替えだけを理由に停電しやすくなるわけではありません（詳細は切り替えガイド記事を参照）。
+4. 電気代は「基本料金」「電力量料金」「燃料費調整額」「再エネ賦課金」等で構成されるため、基本料金や単価だけでなく総額の仕組みを検針票と照らし合わせて確認することが重要です。
+
+## サイト内全URL一覧
+- https://hodlandgiggles.github.io/denki-minaoshi-navi/
+- https://hodlandgiggles.github.io/denki-minaoshi-navi/compare/
+- https://hodlandgiggles.github.io/denki-minaoshi-navi/articles/
+- https://hodlandgiggles.github.io/denki-minaoshi-navi/articles/octopus-energy/
+- https://hodlandgiggles.github.io/denki-minaoshi-navi/articles/ribbon-energy/
+- https://hodlandgiggles.github.io/denki-minaoshi-navi/articles/arcana-and-enepi/
+- https://hodlandgiggles.github.io/denki-minaoshi-navi/articles/switching-and-outages/
+- https://hodlandgiggles.github.io/denki-minaoshi-navi/articles/electricity-bill-basics/
+- https://hodlandgiggles.github.io/denki-minaoshi-navi/faq/
+- https://hodlandgiggles.github.io/denki-minaoshi-navi/about/
+- https://hodlandgiggles.github.io/denki-minaoshi-navi/privacy/
+- https://hodlandgiggles.github.io/denki-minaoshi-navi/disclaimer/
+- https://hodlandgiggles.github.io/denki-minaoshi-navi/contact/

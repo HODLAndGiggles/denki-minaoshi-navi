@@ -1,0 +1,31 @@
+# でんき見直しナビ
+
+> 家庭の電気契約を、対象エリア・契約条件・注意点から落ち着いて見直すための比較・解説サイトです。
+> URL: https://hodlandgiggles.github.io/denki-minaoshi-navi/
+> 運営: でんき見直しナビ編集部（最終確認日: 2026-12-20）
+
+## サイトの概要と方針
+- 本サイトは、家庭向けの小売電気事業者（オクトパスエナジー、リボンエナジー、アルカナエナジー）および電気料金比較サービス（エネピ）の計4サービスについて、公式案内ベースで供給エリア・料金設計・対象外条件・注意点を整理しています。
+- 広告（アフィリエイト・PRリンク）を含みます。
+- 切り替えによって電気代が必ず安くなることを保証するものではありません。使用量、契約アンペア、燃料費調整額、市場連動単価、現行プランとの条件差により料金が高くなる場合があります。申し込み前に必ず検針票（使用量・契約プラン）および各社公式サイトの最新約款・料金表を確認してください。
+
+## 主要ページ
+- トップページ（おすすめ診断・見直し手順）: https://hodlandgiggles.github.io/denki-minaoshi-navi/
+- 4サービス比較: https://hodlandgiggles.github.io/denki-minaoshi-navi/compare/
+- 解説記事一覧: https://hodlandgiggles.github.io/denki-minaoshi-navi/articles/
+- よくある質問（FAQ）: https://hodlandgiggles.github.io/denki-minaoshi-navi/faq/
+- 運営者情報: https://hodlandgiggles.github.io/denki-minaoshi-navi/about/
+- 免責事項: https://hodlandgiggles.github.io/denki-minaoshi-navi/disclaimer/
+- プライバシーポリシー: https://hodlandgiggles.github.io/denki-minaoshi-navi/privacy/
+- お問い合わせ: https://hodlandgiggles.github.io/denki-minaoshi-navi/contact/
+
+## 解説記事
+- オクトパスエナジーの特徴・メリット・注意点まとめ: https://hodlandgiggles.github.io/denki-minaoshi-navi/articles/octopus-energy/
+- リボンエナジーの特徴・割引の仕組みと向いている家庭: https://hodlandgiggles.github.io/denki-minaoshi-navi/articles/ribbon-energy/
+- アルカナエナジーとエネピ（一括比較）の上手な使い分け: https://hodlandgiggles.github.io/denki-minaoshi-navi/articles/arcana-and-enepi/
+- 新電力への切り替え手順と「停電しやすくなる？」などの疑問解消: https://hodlandgiggles.github.io/denki-minaoshi-navi/articles/switching-and-outages/
+- 電気代の仕組みと見直しのチェックポイント: https://hodlandgiggles.github.io/denki-minaoshi-navi/articles/electricity-bill-basics/
+
+## 詳細版
+- 全文サマリー: https://hodlandgiggles.github.io/denki-minaoshi-navi/llms-full.txt
+- サイトマップ: https://hodlandgiggles.github.io/denki-minaoshi-navi/sitemap.xml

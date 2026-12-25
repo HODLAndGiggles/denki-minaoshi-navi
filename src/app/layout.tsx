@@ -7,6 +7,8 @@ import { site } from "@/data/site";
 import { absoluteUrl } from "@/lib/seo";
 import "./globals.css";
 
+const ogImageUrl = absoluteUrl("/og-image.png");
+
 export const metadata: Metadata = {
   metadataBase: new URL(`${site.url}/`),
   title: {
@@ -19,6 +21,13 @@ export const metadata: Metadata = {
     locale: "ja_JP",
     type: "website",
     url: absoluteUrl("/"),
+    images: [{ url: ogImageUrl, width: 1200, height: 630, alt: `${site.name}｜検針票から5分でわかる電力会社比較` }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `${site.name}｜新電力・電気代の見直し比較`,
+    description: site.description,
+    images: [ogImageUrl],
   },
 };
 
